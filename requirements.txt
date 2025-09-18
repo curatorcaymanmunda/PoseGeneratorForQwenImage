@@ -1,0 +1,49 @@
+# Pose Studio - AI Character Pose Manipulation
+# Tested and verified package versions
+
+# Core AI/ML Framework
+torch==2.8.0
+torchvision==0.23.0
+torchaudio==2.8.0
+
+# Diffusion Models & Transformers
+diffusers @ git+https://github.com/huggingface/diffusers@7a2b78bf0f788d311cc96b61e660a8e13e3b1e63
+transformers==4.52.4
+accelerate==1.10.1
+
+# Image Processing & Computer Vision
+Pillow==11.3.0
+opencv-python==4.11.0.86
+controlnet_aux==0.0.10
+numpy==1.26.4
+
+# GUI Framework (usually included with Python)
+# tkinter - included with most Python installations
+
+# Additional AI/ML utilities
+safetensors==0.6.2
+huggingface-hub==0.34.4
+
+# Performance optimizations (NVIDIA CUDA)
+nvidia-cuda-runtime-cu12==12.8.90
+nvidia-cudnn-cu12==9.10.2.21
+
+# Optional but recommended for memory efficiency
+einops==0.8.1
+
+# System Requirements:
+# - Python 3.10+ (tested on 3.10.12)
+# - NVIDIA GPU with CUDA 12.8+ support
+# - Minimum 8GB VRAM (16GB+ recommended for 2048px generation)
+# - 16GB+ system RAM recommended
+
+# Installation Notes:
+# 1. Install PyTorch with CUDA support first:
+#    pip install torch==2.8.0 torchvision==0.23.0 torchaudio==2.8.0 --index-url https://download.pytorch.org/whl/cu128
+# 2. Then install remaining requirements:
+#    pip install -r requirements.txt
+
+# Verified Environment:
+# - Ubuntu/Linux
+# - NVIDIA RTX PRO 6000 Blackwell (97GB VRAM)
+# - CUDA 12.8
